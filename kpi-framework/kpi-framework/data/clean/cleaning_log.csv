@@ -1,0 +1,14 @@
+table,rule,rows_affected
+goods_in,Duplicate rows removed,32
+goods_in,arrived_at: day-first dates converted,510
+goods_in,booked_in_at: day-first dates converted,536
+goods_in,Supplier codes upper-cased,130
+goods_in,Negative quantities made positive (sign error),3
+returns,Duplicate rows removed,19
+returns,parcel_arrived_at: day-first dates converted,282
+returns,ir_created_at: day-first dates converted,274
+returns,restocked_at: day-first dates converted,285
+returns,Status labels standardised,183
+errors,Duplicate rows removed,8
+errors,occurred_at: day-first dates converted,71
+errors,Error type labels standardised,48

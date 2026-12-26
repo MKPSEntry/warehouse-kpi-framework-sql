@@ -1,7 +1,5 @@
 # Portfolio Summary: A KPI Framework for a Warehouse, Built in SQL
 
-*Draft in my own voice. Please review before publishing.*
-
 ## Overview
 - Rebuilt in SQL (SQLite) from a KPI framework I developed on real data, using synthetic data throughout so nothing confidential is shown.
 - Covers five warehouse areas (Fulfilment, Shipping, Goods In, Errors, Returns) with 16 built KPIs, plus a KPI dictionary that also defines headline KPIs for four other teams.
